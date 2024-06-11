@@ -30,6 +30,7 @@ Subnet mask: 255.0.0.0
 Default gateway: 10.0.0.1
 Preferred DNS server: 127.0.0.1
 Alternate DNS server: 1.1.1.1
+
 ![image](https://github.com/Thilaq/Redes-2-Windows-Server/assets/84451644/873316e3-181f-4eb4-a416-75ebdc0c2f21)
 
 
