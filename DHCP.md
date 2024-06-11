@@ -9,3 +9,10 @@
 
 - Se aparecer Running está tudo certo
 ![image](https://github.com/Thilaq/Redes-2-Windows-Server/assets/84451644/ccb60cee-8c47-40ad-948f-8d957732050f)
+
+- Vá em Tools > DHCP
+![image](https://github.com/Thilaq/Redes-2-Windows-Server/assets/84451644/285fea13-0540-46e7-a976-0c2721d9c93c)
+
+- New Scope vá e Tools > computer management > server > IPV4 > Scope
+![image](https://github.com/Thilaq/Redes-2-Windows-Server/assets/84451644/8989ad1e-4b11-4677-90c7-cc73b6d96fa6)
+![image](https://github.com/Thilaq/Redes-2-Windows-Server/assets/84451644/96da7dde-b3af-408c-a0b1-22610c96273e)
