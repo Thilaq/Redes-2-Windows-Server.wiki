@@ -15,4 +15,18 @@
 
 - New Scope vá e Tools > computer management > server > IPV4 > Scope
 ![image](https://github.com/Thilaq/Redes-2-Windows-Server/assets/84451644/8989ad1e-4b11-4677-90c7-cc73b6d96fa6)
+
+- Adicione os IPs abaixo
 ![image](https://github.com/Thilaq/Redes-2-Windows-Server/assets/84451644/96da7dde-b3af-408c-a0b1-22610c96273e)
+![image](https://github.com/Thilaq/Redes-2-Windows-Server/assets/84451644/253c388f-7f6c-43b2-8427-667d852806fb)
+
+- Adicione exceções
+![image](https://github.com/Thilaq/Redes-2-Windows-Server/assets/84451644/a62ba3c4-99fb-4942-b0d6-bb947fc2cc9c)
+![image](https://github.com/Thilaq/Redes-2-Windows-Server/assets/84451644/45d1a9df-76e0-4b5d-aff2-313913880589)
+![image](https://github.com/Thilaq/Redes-2-Windows-Server/assets/84451644/b06d111e-ce8f-4e40-aa6b-add6b237afca)
+
+- Configurar para atualizar as estatísticas automáticamente
+![image](https://github.com/Thilaq/Redes-2-Windows-Server/assets/84451644/a3dbcfeb-9348-4296-8a1a-728a658fd1be)
+![image](https://github.com/Thilaq/Redes-2-Windows-Server/assets/84451644/638fdb70-094d-4550-acef-c74018852f87)
+
+
