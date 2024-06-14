@@ -1,8 +1,10 @@
 - Novamente clique em Add Roles and Features
 ![image](https://github.com/Thilaq/Redes-2-Windows-Server/assets/84451644/60e1c3dc-1559-4bf6-9cf7-073a5ed11c0f)
 
-- Em Role Services selecione o que é mostrado no gif abaixo:
-![244874688-63032cd1-72cb-4393-b3a7-efd29065621c](https://github.com/Thilaq/Redes-2-Windows-Server/assets/84451644/1a447c2d-ea63-4f3a-8cf5-4d780dc4c570)
+- Em Role Services selecione o que é mostrado nas imagens abaixo
+![Captura de tela 2024-06-14 164430](https://github.com/Thilaq/Redes-2-Windows-Server/assets/84451644/4a9cbb5d-06cc-49f7-a281-7838ec482d52)
+![Captura de tela 2024-06-14 164440](https://github.com/Thilaq/Redes-2-Windows-Server/assets/84451644/8e3ea846-32af-486e-b337-ccce5905f831)
+
 
 -após a instalação coloque no navegador http:localhost para teste, esta tela deverá aparecer
 ![image](https://github.com/Thilaq/Redes-2-Windows-Server/assets/84451644/07e9b709-cca3-45e6-bf09-e9b6c2605fc7)
