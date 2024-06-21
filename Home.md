@@ -1,4 +1,7 @@
-
+Instituto Federal de Educação, Ciência e Tecnologia do Maranhão
+Aluno: Thiago Lima de Aquino
+Turma: BCC-VII
+Professor: Paulo Henrique S. Barbosa
 
 - Baixe o Windows Server 2016 [aqui](https://www.microsoft.com/en-us/evalcenter/download-windows-server-2016)
 - Baixe a Máquina Virtual [aqui](https://www.virtualbox.org/)
